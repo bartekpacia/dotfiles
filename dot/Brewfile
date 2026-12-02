@@ -73,15 +73,14 @@ cask 'vlc'
 cask 'font-jetbrains-mono' # the ASCII font for iTerm2
 cask 'font-hack-nerd-font' # the non-ASCII font for iTerm2 (needed by lsd)
 
-# Specific taps
-
-tap 'bartekpacia/tools'
-brew 'bartekpacia/tools/emu'
+# Specific taps. Homebrew 6+ refuses to load a third-party tap until it is trusted.
+tap 'bartekpacia/tools', trusted: true
+cask 'bartekpacia/tools/emu'
 brew 'bartekpacia/tools/fhome'
 brew 'bartekpacia/tools/fhomed'
 brew 'bartekpacia/tools/scripts'
 
-tap 'leoafarias/fvm'
+tap 'leoafarias/fvm', trusted: true
 brew 'leoafarias/fvm/fvm'
 
 mas 'iMovie', id: 408981434
