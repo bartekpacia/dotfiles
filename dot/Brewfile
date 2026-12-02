@@ -81,6 +81,7 @@ brew 'bartekpacia/tools/scripts'
 tap 'leoafarias/fvm', trusted: true
 brew 'leoafarias/fvm/fvm'
 
+mas '1Password for Safari', id: 1569813296
 mas 'iMovie', id: 408981434
 mas 'Keynote', id: 361285480
 mas 'Notability', id: 360593530
