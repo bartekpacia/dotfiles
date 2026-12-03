@@ -9,6 +9,7 @@ Host *
     StrictHostKeyChecking ask
     AddKeysToAgent confirm
     UpdateHostKeys no
+    KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,ecdh-sha2-nistp384,ecdh-sha2-nistp521
 
 # Aliases only say *where* to connect.
 # Per-host behavior lives in the Match blocks below,
